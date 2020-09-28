@@ -1,27 +1,27 @@
 ## Resident
-| Command                       | Permission                             | Description                                              |
-| ----------------------------- | -------------------------------------- | -------------------------------------------------------- |
-| `/resident`, `/res`           | `atherystowns.resident.base`           | Base resident command                                    |
-| `/resident info <player>`     | `atherystowns.resident.info`           | Displays information about a resident                    |
-| `/resident friend <player>`   | `atherystowns.resident.friend`         | Adds a player as a friend                                |
-| `/resident unfriend <player>` | `atherystowns.resident.unfriend`       | Removes a player as a friend                             |
-| `/plot permission`            | `atherystowns.plot.modify_permissions` | Base plot command                                        |
-| `/plot permission info`       | `atherystowns.plot.permission.info`    | Lists all permissions for each group in the current plot |
-| `/plot permission list`       | `atherystowns.plot.permission.list`    | Lists all world permissions                              |
-| `/plot permission grant`      | `atherystowns.plot.permission.grant`   | Grant permission to plot group                           |
-| `/plot permission revoke`     | `atherystowns.plot.permission.revoke`  | Revoke permission from plot group                        |
+| Command                       | Permission                       | Description                           |
+| ----------------------------- | -------------------------------- | ------------------------------------- |
+| `/resident`, `/res`           | `atherystowns.resident.base`     | Base resident command                 |
+| `/resident info <player>`     | `atherystowns.resident.info`     | Displays information about a resident |
+| `/resident friend <player>`   | `atherystowns.resident.friend`   | Adds a player as a friend             |
+| `/resident unfriend <player>` | `atherystowns.resident.unfriend` | Removes a player as a friend          |
 
 ## Plot
-| Command                     | Permission                      | Description                                            |
-| --------------------------- | ------------------------------- | ------------------------------------------------------ |
-| `/plot`, `/p`               | `atherystowns.plot.base`        | Base plot command                                      |
-| `/plot info`, `/plot here`  | `atherystowns.plot.info`        | Displays information about the plot you're standing on |
-| `/plot select A`            | N/A                             | Selects corner A for plot manipulation                 |
-| `/plot select B`            | N/A                             | Selects corner B for plot manipulation                 |
-| `/plot select clear`        | N/A                             | Clears your currently selected points                  |
-| `/plot border <true/false>` | `atherystowns.plot.border`      | Displays outline for town plots                        |
-| `/plot rename <new name>`   | `atherystowns.town.plot.rename` | Renames the plot at your location                      |
-| `/plot grant <player>`      | `atherystowns.town.plot.grant`  | Grants the player the plot you're standing on          |
+| Command                     | Permission                             | Description                                              |
+| --------------------------- | -------------------------------------- | -------------------------------------------------------- |
+| `/plot`, `/p`               | `atherystowns.plot.base`               | Base plot command                                        |
+| `/plot info`, `/plot here`  | `atherystowns.plot.info`               | Displays information about the plot you're standing on   |
+| `/plot select A`            | N/A                                    | Selects corner A for plot manipulation                   |
+| `/plot select B`            | N/A                                    | Selects corner B for plot manipulation                   |
+| `/plot select clear`        | N/A                                    | Clears your currently selected points                    |
+| `/plot border <true/false>` | `atherystowns.plot.border`             | Displays outline for town plots                          |
+| `/plot rename <new name>`   | `atherystowns.town.plot.rename`        | Renames the plot at your location                        |
+| `/plot grant <player>`      | `atherystowns.town.plot.grant`         | Grants the player the plot you're standing on            |
+| `/plot permission`          | `atherystowns.plot.modify_permissions` | Base plot command                                        |
+| `/plot permission info`     | `atherystowns.plot.permission.info`    | Lists all permissions for each group in the current plot |
+| `/plot permission list`     | `atherystowns.plot.permission.list`    | Lists all world permissions                              |
+| `/plot permission grant`    | `atherystowns.plot.permission.grant`   | Grant permission to plot group                           |
+| `/plot permission revoke`   | `atherystowns.plot.permission.revoke`  | Revoke permission from plot group                        |
 
 ## Town
 | Command                                          | Permission                       | Description                       |

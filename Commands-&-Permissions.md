@@ -9,7 +9,7 @@
 | `/resident unfriend <player>` |             |             |
 
 ### Plot
-| Command                                             | Permissions | Description |
+| Command                                             | Permission  | Description |
 |-----------------------------------------------------|-------------|-------------|
 | `/plot`, `/p`                                       |             |             |
 | `/plot info`, `/plot here`                          |             |             |
@@ -24,7 +24,7 @@
 | `/plot revoke <player/town/nation> <permission>`    |             |             |
 
 ### Town
-| Command                                          | Permissions | Description |
+| Command                                          | Permission  | Description |
 |--------------------------------------------------|-------------|-------------|
 | `/town`, `/t`                                    |             |             |
 | `/town info <town>`                              |             |             |
@@ -57,14 +57,14 @@
 | `/town role revoke <player> <role>`              |             |             |
 
 ### Town Admin Commands
-| Command                   | Permissions | Description |
+| Command                   | Permission  | Description |
 |---------------------------|-------------|-------------|
 | `/town decrease <amount>` |             |             |
 | `/town increase <amount>` |             |             |
 
 
 ### Nation
-| Command                                            | Permissions | Description |
+| Command                                            | Permission  | Description |
 |----------------------------------------------------|-------------|-------------|
 | `/nation`, `/n`                                    |             |             |
 | `/nation info <nation>`                            |             |             |
@@ -85,7 +85,7 @@
 | `/nation role revoke <player> <role>`              |             |             |
 
 ### Nation Admin Commands
-| Command                    | Permissions | Description |
+| Command                    | Permission  | Description |
 |----------------------------|-------------|-------------|
 | `/nation create <name>`    |             |             |
 | `/nation disband <nation>` |             |             |

@@ -1,8 +1,8 @@
-* Introduction
-* Commands & Permissions
+* [Introduction](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Introduction)
+* [Commands & Permissions](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Commands-&-Permissions)
 * Towns
-  * Creating a Town
-  * Managing a Town
+  * [Creating a Town](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Creating-a-Town)
+  * [Managing a Town](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Managing-a-Town)
 * Nations
-  * Creating a Nation
-  * Managing a Nation
+  * [Creating a Nation](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Creating-a-Nation)
+  * [Managing a Nation](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Managing-a-Nation)

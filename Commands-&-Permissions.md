@@ -1,7 +1,7 @@
 ## Commands
 
 ### Resident
-| Command                       | Permissions | Description |
+| Command                       | Permission  | Description |
 |-------------------------------|-------------|-------------|
 | `/resident`, `/res`           |             |             |
 | `/resident info <player>`     |             |             |

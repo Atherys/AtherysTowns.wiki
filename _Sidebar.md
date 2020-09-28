@@ -6,3 +6,5 @@
 * Nations
   * [Creating a Nation](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Creating-a-Nation)
   * [Managing a Nation](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Managing-a-Nation)
+* Residents
+  * [Resident Permissions](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Resident-Permissions)

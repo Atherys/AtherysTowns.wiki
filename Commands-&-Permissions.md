@@ -96,5 +96,5 @@
 
 * `atherystowns.nation.chat` - Allows a player to use Nation Chat
 * `atherystowns.town.chat` - Allows a player to use Town Chat
-* `atherystowns.town.create_without_nation` - Allows a player to create a nation without a nation
-* `atherystowns.town.create_without_party` - Allows a player to create a nation without being in a party
+* `atherystowns.town.create_without_nation` - Allows a player to create a town without a nation
+* `atherystowns.town.create_without_party` - Allows a player to create a town without being in a party

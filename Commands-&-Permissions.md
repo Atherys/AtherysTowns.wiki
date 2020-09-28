@@ -89,7 +89,7 @@
 | `/nation add <nation> <town>`    | `atherystowns.nation.admin.add`          | Adds a town to a nation                                              |
 | `/nation remove <nation> <town>` | `atherystowns.nation.admin.remove`       | Removes a town from a nation                                         |
 | `/nation plot`                   | `atherystowns.nation.admin.plot`         | Displays information about the Nation Plot the player is standing in |
-| `/nation claim <nation>`         | `atherystowns.town.plot.unclaim`         | Claims the current plot selection for the specified nation           |
+| `/nation claim <nation>`         | `atherystowns.nation.admin.plot.claim`   | Claims the current plot selection for the specified nation           |
 | `/nation unclaim <nation>`       | `atherystowns.nation.admin.plot.unclaim` | Deletes the nation plot you are currently standing in                |
 
 # Other Permissions

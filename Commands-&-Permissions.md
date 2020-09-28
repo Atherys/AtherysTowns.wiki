@@ -56,37 +56,45 @@
 | `/town role revoke <player> <role>`              | `atherystowns.town.role`         | Revoke town role from resident                                                             |
 
 ## Town Admin
-| Command                   | Permission | Description |
-| ------------------------- | ---------- | ----------- |
-| `/town decrease <amount>` | ``         |             |
-| `/town increase <amount>` | ``         |             |
-
+| Command                   | Permission                         | Description                    |
+| ------------------------- | ---------------------------------- | ------------------------------ |
+| `/town decrease <amount>` | `atherystowns.admin.town.decrease` | Decreases the size of the town |
+| `/town increase <amount>` | `atherystowns.admin.town.increase` | Increases the size of the town |
 
 ## Nation
-| Command                                            | Permission | Description |
-| -------------------------------------------------- | ---------- | ----------- |
-| `/nation`, `/n`                                    | ``         |             |
-| `/nation info <nation>`                            | ``         |             |
-| `/nation list`                                     | ``         |             |
-| `/nation here`                                     | ``         |             |
-| `/nation name <name>`                              | ``         |             |
-| `/nation description <description>`                | ``         |             |
-| `/nation capital <town>`                           | ``         |             |
-| `/nation ally <nation>`                            | ``         |             |
-| `/nation neutral <nation>`                         | ``         |             |
-| `/nation enemy <nation>`                           | ``         |             |
-| `/nation deposit <amount> <currency>`              | ``         |             |
-| `/nation withdraw <amount> <currency>`             | ``         |             |
-| `/nation permit <player/town/nation> <permission>` | ``         |             |
-| `/nation revoke <player/town/nation> <permission>` | ``         |             |
-| `/nation tax <tax>`                                | ``         |             |
-| `/nation role add <player> <role>`                 | ``         |             |
-| `/nation role revoke <player> <role>`              | ``         |             |
+| Command                                            | Permission                        | Description                                                      |
+| -------------------------------------------------- | --------------------------------- | ---------------------------------------------------------------- |
+| `/nation`, `/n`                                    | `atherystowns.nation.base`        | Base nation command                                              |
+| `/nation info <nation>`                            | `atherystowns.nation.info`        | Displays information about the nation                            |
+| `/nation list`                                     | `atherystowns.nation.list`        | Lists all nations                                                |
+| `/nation name <name>`                              | `atherystowns.nation.name`        | Sets the nation's description                                    |
+| `/nation description <description>`                | `atherystowns.nation.description` | Set the capital for your nation                                  |
+| `/nation capital <town>`                           | `atherystowns.nation.capital`     | Set the capital for your nation                                  |
+| `/nation ally <nation>`                            | `atherystowns.nation.ally`        | Makes a nation allied with yours                                 |
+| `/nation neutral <nation>`                         | `atherystowns.nation.neutral`     | Makes a nation neutral with yours                                |
+| `/nation enemy <nation>`                           | `atherystowns.nation.enemy`       | Makes a nation enemies with yours                                |
+| `/nation deposit <amount> <currency>`              | `atherystowns.nation.deposit`     | Deposits funds into the nation                                   |
+| `/nation withdraw <amount> <currency>`             | `atherystowns.nation.withdraw`    | Withdraws funds from the nation                                  |
+| `/nation permit <player/town/nation> <permission>` | `atherystowns.nation.permission`  | Grants a resident, town, or nation a permission with your nation |
+| `/nation revoke <player/town/nation> <permission>` | `atherystowns.nation.permission`  | Revokes a permission from an entity                              |
+| `/nation tax <tax>`                                | `atherystowns.nation.tax`         | Set the nation tax                                               |
+| `/nation role add <player> <role>`                 | `atherystowns.nation.role`        | Add role to nation resident                                      |
+| `/nation role revoke <player> <role>`              | `atherystowns.nation.role`        | Revoke role from nation resident                                 |
 
 ## Nation Admin
-| Command                    | Permission | Description |
-| -------------------------- | ---------- | ----------- |
-| `/nation create <name>`    | ``         |             |
-| `/nation disband <nation>` | ``         |             |
-| `/nation add <town>`       | ``         |             |
-| `/nation remove <town>`    | ``         |             |
+| Command                          | Permission                               | Description                                                          |
+| -------------------------------- | ---------------------------------------- | -------------------------------------------------------------------- |
+| `/nation create <name>`          | `atherystowns.nation.admin.create`       | Creates a nation                                                     |
+| `/nation disband <nation>`       | `atherystowns.nation.admin.disband`      | Disbands a nation                                                    |
+| `/nation add <nation> <town>`    | `atherystowns.nation.admin.add`          | Adds a town to a nation                                              |
+| `/nation remove <nation> <town>` | `atherystowns.nation.admin.remove`       | Removes a town from a nation                                         |
+| `/nation plot`                   | `atherystowns.nation.admin.plot`         | Displays information about the Nation Plot the player is standing in |
+| `/nation claim <nation>`         | `atherystowns.town.plot.unclaim`         | Claims the current plot selection for the specified nation           |
+| `/nation unclaim <nation>`       | `atherystowns.nation.admin.plot.unclaim` | Deletes the nation plot you are currently standing in                |
+
+# Other Permissions
+
+* `atherystowns.nation.chat` - Allows a player to use Nation Chat
+* `atherystowns.town.chat` - Allows a player to use Town Chat
+* `atherystowns.town.create_without_nation` - Allows a player to create a nation without a nation
+* `atherystowns.town.create_without_party` - Allows a player to create a nation without being in a party

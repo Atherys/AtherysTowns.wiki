@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Home)
+* [Home](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Home)
 * [Commands & Permissions](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Commands-&-Permissions)
 * Towns
   * [Creating a Town](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Creating-a-Town)

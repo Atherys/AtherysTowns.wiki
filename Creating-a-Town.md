@@ -10,3 +10,5 @@ Towns are subdivided into plots. A plot is a region of the world between a set o
 
 ### Town
 Finally, a town is a named collection of town plots and residents. The plots are the area that the town takes up in the world, while the residents are the people who live within the town. A town may belong to a nation.
+
+# Creating Your First Town

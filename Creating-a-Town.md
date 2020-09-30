@@ -12,3 +12,6 @@ Towns are subdivided into plots. A plot is a region of the world between a set o
 Finally, a town is a named collection of town plots and residents. The plots are the area that the town takes up in the world, while the residents are the people who live within the town. A town may belong to a nation.
 
 # Creating Your First Town
+To create a town, you must first make a plot selection. Select the two corners of your town's first plot with `/plot select a` and `/plot select b`. Then, use the command `/town create <name>` to create it. By default, the home plot is required to be in a nation. This can be circumvented with the `atherystowns.town.create_without_nation` permission.
+
+A party is also required by default, and you must be the party leader. Upon using the command, a poll will be sent to everyone in your party to agree to its formation. Once the configurable amount of players required is fulfilled, you will receive a prompt to create your town. A configurable fee will also be charged. The `atherystowns.town.create_without_party` can circumvent this party requirement.

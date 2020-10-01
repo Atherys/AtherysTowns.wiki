@@ -2,7 +2,7 @@
 Plots are rectangular pieces of land that make up the physical space of your town. 
 
 ## Creating New Plots
-New plots are created in a similar way to your town. Use `/plot select a` and `/plot select b` to select the two corners for your plot. Then, `/town claim` can be used to claim that selection for your town. The new plot must be connected to your other plots.
+New plots are created in a similar way to your town. Use `/plot select a` and `/plot select b` to select the two corners for your plot. Then, `/town claim` can be used to claim that selection for your town. The new plot must be connected to your other plots, and must be within your nation's borders.
 
 > Tip: use /plot borders to view the borders of plots. Green means your selection is valid, while yellow means your selection is invalid.
 

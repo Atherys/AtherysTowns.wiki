@@ -1,4 +1,3 @@
-# Plots
 Plots are rectangular pieces of land that make up the physical space of your town. 
 
 ## Creating New Plots

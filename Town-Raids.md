@@ -13,7 +13,7 @@ A town raid is a short-lived spawn point. It is intended to be used in the vicin
 
 ## Configuration
 
-```groovy
+```kotlin
 raid {
     # How far the boss bar for the raid point should be visible
     town-raid-boss-bar-distance=20

@@ -34,7 +34,7 @@ raid {
     # Minimum distance from the town where a raid point can be created
     town-raid-min-creation-distance=20
     # The skin UUID for the entity that is spawned to represent the raid point
-    town-raid-skin-uuid=b1759db2-3b7f-4d5d-9155-70aca6e94cba
+    town-raid-skin-uuid="b1759db2-3b7f-4d5d-9155-70aca6e94cba"
     # Radius of possible spawn locations
     town-raid-spawn-radius=450
 }

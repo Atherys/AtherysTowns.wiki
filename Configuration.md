@@ -1,6 +1,6 @@
 Here is a commented example configuration for the AtherysTowns plugin
 
-```hocon
+```conf
 economy-enabled=false
 max-residents-to-display=25
 min-residents-to-create-town=3

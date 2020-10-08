@@ -1,0 +1,26 @@
+## Town & Nation Roles
+
+In the AtherysTowns config, there is the ability to configure Town and Nation roles. AtherysTowns depends on a permission management plugin being present for these roles to work. We recommend the LuckPerms plugin. 
+
+There are 2 roles configurations, one for town roles and one for nation roles. They are found under `town.roles` and `nation.roles` respectively. You can find the examples above. Each role is a group of permissions that are bundled together under a common name. There are differences between nation roles and town roles in terms of which permissions can be assigned to which roles. There are permissions that are intended for nation roles, and permissions that are intended for town roles. 
+
+* **Town Roles** have **Town Permissions** and **World Permissions**
+* **Nation Roles** have only **Nation Permissions**.
+
+### World Permissions
+World permissions are related to actions that the player can take in Minecraft. Breaking blocks, placing blocks, interacting with redstone, tile entities and others. These can also be used with the `/plot permission` commands to allow or deny specific players or player groups access to a plot. Here is a list of all world permissions:
+
+|Permission|Description|
+|---|---|
+|`atherystowns.world.build`|Ability to place blocks|
+|`atherystowns.world.destroy`|Ability to destroying blocks|
+|`atherystowns.world.damage.nonplayers`|Ability to damage non-player entities|
+|`atherystowns.world.damage.players`|Ability to damage other players|
+|`atherystowns.world.interact.doors`|Ability to interact with doors|
+|`atherystowns.world.interact.redstone`|Ability to interact with redstone|
+|`atherystowns.world.interact.tile`|Ability to interact with tile entities ( Chests, Furnaces, etc. )|
+|`atherystowns.world.interact.entities`|Ability to interact with entities ( milking a cow, shearing a sheep, etc. )|
+|`atherystowns.world.spawn.entities`|Ability to spawn entities|
+
+### Town Permissions
+### Nation Permissions

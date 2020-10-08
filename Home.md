@@ -7,6 +7,7 @@ AtherysTowns is a Sponge plugin inspired for Towny, intended to bring features o
 ## Dependencies
 * AtherysCore
 * AtherysParties
+* Permission Management Plugin ( LuckPerms Recommended )
 * PostgreSQL Database
 
 ## Guide

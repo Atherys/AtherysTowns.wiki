@@ -2,7 +2,7 @@
 
 In the AtherysTowns config, there is the ability to configure Town and Nation roles. AtherysTowns depends on a permission management plugin being present for these roles to work. We recommend the LuckPerms plugin. 
 
-There are 2 roles configurations, one for town roles and one for nation roles. They are found under `town.roles` and `nation.roles` respectively. You can find the examples above. Each role is a group of permissions that are bundled together under a common name. There are differences between nation roles and town roles in terms of which permissions can be assigned to which roles. There are permissions that are intended for nation roles, and permissions that are intended for town roles. 
+There are 2 roles configurations, one for town roles and one for nation roles. They are found under `town.roles` and `nation.roles` respectively. You can find the examples of these in the [Example Configuration](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Configuration). Each role is a group of permissions that are bundled together under a common name. There are differences between nation roles and town roles in terms of which permissions can be assigned to which roles. There are permissions that are intended for nation roles, and permissions that are intended for town roles. 
 
 * **Town Roles** have **Town Permissions** and **World Permissions**
 * **Nation Roles** have only **Nation Permissions**.

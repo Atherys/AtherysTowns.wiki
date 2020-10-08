@@ -7,7 +7,7 @@ There are 2 roles configurations, one for town roles and one for nation roles. T
 * **Town Roles** have **Town Permissions** and **World Permissions**
 * **Nation Roles** have only **Nation Permissions**.
 
-⚠️_The `roles` configurations in the config are ONLY meant to initialize the permission groups with your permission management plugin. If you modify the configured roles after they have already been created, nothing will happen, and they will not be updated. To update them, please refer to your permission management plugin on how to update permission group permissions._
+⚠️ _The `roles` configurations in the config are ONLY meant to initialize the permission groups with your permission management plugin. If you modify the configured roles after they have already been created, nothing will happen, and they will not be updated. To update them, please refer to your permission management plugin on how to update permission group permissions._
 
 ### World Permissions
 World permissions are related to actions that the player can take in Minecraft. Breaking blocks, placing blocks, interacting with redstone, tile entities and others. These can also be used with the `/plot permission` commands to allow or deny specific players or player groups access to a plot. Here is a list of all world permissions:

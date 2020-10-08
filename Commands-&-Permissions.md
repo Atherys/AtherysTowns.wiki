@@ -17,7 +17,7 @@
 | `/plot border <true/false>`                   | `atherystowns.plot.border`             | Displays outline for town plots                          |
 | `/plot rename <new name>`                     | `atherystowns.town.plot.rename`        | Renames the plot at your location                        |
 | `/plot grant <player>`                        | `atherystowns.town.plot.grant`         | Grants the player the plot you're standing on            |
-| `/plot permission`                            | `atherystowns.plot.modify_permissions` | Base plot command                                        |
+| `/plot permission`                            | `atherystowns.plot.permission.base`    | Base plot command                                        |
 | `/plot permission info`                       | `atherystowns.plot.permission.info`    | Lists all permissions for each group in the current plot |
 | `/plot permission list`                       | `atherystowns.plot.permission.list`    | Lists all world permissions                              |
 | `/plot permission grant <type> <permission>`  | `atherystowns.plot.permission.grant`   | Grant permission to plot group                           |

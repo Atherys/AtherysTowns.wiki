@@ -27,10 +27,6 @@ World permissions are related to actions that the player can take in Minecraft. 
 ### Town Permissions
 
 Town permissions are defined as any action that a player might take in the context of the town they are a member of. This is taken to mean the `/town` and `/plot` commands a player has access to. These permissions are, in fact, a subset of the `/town` and `/plot` command permissions. Here they are listed:
-#### Plot
-|Permission|Description|
-|---|---|
-|``||
 
 #### Town
 |Permission|Description|

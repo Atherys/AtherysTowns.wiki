@@ -28,7 +28,6 @@ World permissions are related to actions that the player can take in Minecraft. 
 
 Town permissions are defined as any action that a player might take in the context of the town they are a member of. This is taken to mean the `/town` and `/plot` commands a player has access to. These permissions are, in fact, a subset of the `/town` and `/plot` command permissions. Here they are listed:
 
-#### Town
 |Permission|Description|
 |---|---|
 |`atherystowns.town.chat`|Use town chat|
@@ -61,4 +60,11 @@ Town permissions are defined as any action that a player might take in the conte
 
 ### Nation Permissions
 
-Nation permissions are defined as any action that a player might take in the context of the nation their town is a member of. This is taken to mean the `/nation` commands a player has access to. These permissions are, in fact, the `/nation` command permissions, and they can be found in the [Commands](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Commands-&-Permissions) article.
+Nation permissions are defined as any action that a player might take in the context of the nation their town is a member of. This is taken to mean the `/nation` commands a player has access to. These permissions are, in fact, a subset of the `/nation` command permissions. Here they are listed:
+
+|Permission|Description|
+|---|---|
+|``||
+|``||
+|``||
+|``||

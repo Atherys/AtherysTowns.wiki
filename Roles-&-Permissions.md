@@ -26,7 +26,42 @@ World permissions are related to actions that the player can take in Minecraft. 
 
 ### Town Permissions
 
-Town permissions are defined as any action that a player might take in the context of the town they are a member of. This is taken to mean the `/town` and `/plot` commands a player has access to. These permissions are, in fact, the `/town` and `/plot` command permissions, and they can be found in the [Commands](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Commands-&-Permissions) article.
+Town permissions are defined as any action that a player might take in the context of the town they are a member of. This is taken to mean the `/town` and `/plot` commands a player has access to. These permissions are, in fact, a subset of the `/town` and `/plot` command permissions. Here they are listed:
+#### Plot
+|Permission|Description|
+|---|---|
+|``||
+
+#### Town
+|Permission|Description|
+|---|---|
+|`atherystowns.town.chat`|Use town chat|
+|`atherystowns.town.leader`|Transfer town leadership|
+|`atherystowns.town.pvp`|Set town pvp|
+|`atherystowns.town.setspawn`|Set town spawn|
+|`atherystowns.town.joinable`|Set town as joinable|
+|`atherystowns.town.color`|Set the town color|
+|`atherystowns.town.motd`|Set the town motd|
+|`atherystowns.town.description`|Set the town description|
+|`atherystowns.town.name`|Set the town name|
+|`atherystowns.town.nation`|Join your town to a nation|
+|`atherystowns.town.create_without_nation`|Create a town without a nation|
+|`atherystowns.town.create_without_party`|Create a town without a party|
+|`atherystowns.town.deposit`|Deposit money into the town bank|
+|`atherystowns.town.withdraw`|Withdraw money from the town bank|
+|`atherystowns.town.permission`|Change permissions of other residents in the town context|
+|`atherystowns.town.role`|Change roles of other residents in the town context|
+|`atherystowns.plot.unclaim`|Unclaim a plot|
+|`atherystowns.plot.claim`|Claim a plot|
+|`atherystowns.plot.rename`|Rename a plot|
+|`atherystowns.plot.grant`|Grant a plot to a town resident|
+|`atherystowns.town.kick`|Kick someone from the town|
+|`atherystowns.town.invite`|Invite someone to the town|
+|`atherystowns.town.ruin`|Destroy the town|
+|`atherystowns.town.paydebt`|Pay the town's tax debt from the town bank|
+|`atherystowns.town.raid.start`|Start a new town raid|
+|`atherystowns.town.raid.cancel`|Cancel the existing town raid|
+
 
 ### Nation Permissions
 

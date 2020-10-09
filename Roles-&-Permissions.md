@@ -64,7 +64,19 @@ Nation permissions are defined as any action that a player might take in the con
 
 |Permission|Description|
 |---|---|
-|``||
-|``||
-|``||
-|``||
+|`atherystowns.nation.chat`|Use nation chat|
+|`atherystowns.nation.leader`|Transfer nation leadership|
+|`atherystowns.nation.joinable`|Set nation as joinable|
+|`atherystowns.nation.add_ally`|Set a nation as an ally|
+|`atherystowns.nation.add_neutral`|Set a nation as neutral|
+|`atherystowns.nation.add_enemy`|Set a nation as an enemy|
+|`atherystowns.nation.description`|Set the nation description|
+|`atherystowns.nation.name`|Set the nation name|
+|`atherystowns.nation.tax`|Set the nation tax|
+|`atherystowns.nation.invite`|Invite a town to your nation|
+|`atherystowns.nation.kick`|Kick a town from the nation|
+|`atherystowns.nation.deposit`|Deposit currency into the nation bank|
+|`atherystowns.nation.withdraw`|Withdraw currency from the nation bank|
+|`atherystowns.nation.permission`|Change permissions of other residents in the nation context|
+|`atherystowns.nation.role`|Change nation roles of other residents in the nation context|
+|`atherystowns.nation.capital`|Change the nation capital|

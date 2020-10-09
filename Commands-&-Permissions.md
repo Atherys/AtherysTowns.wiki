@@ -15,8 +15,8 @@
 | `/plot select B`                              | N/A                                    | Selects corner B for plot manipulation                   |
 | `/plot select clear`                          | N/A                                    | Clears your currently selected points                    |
 | `/plot border <true/false>`                   | `atherystowns.plot.border`             | Displays outline for town plots                          |
-| `/plot rename <new name>`                     | `atherystowns.town.plot.rename`        | Renames the plot at your location                        |
-| `/plot grant <player>`                        | `atherystowns.town.plot.grant`         | Grants the player the plot you're standing on            |
+| `/plot rename <new name>`                     | `atherystowns.plot.rename`        | Renames the plot at your location                        |
+| `/plot grant <player>`                        | `atherystowns.plot.grant`         | Grants the player the plot you're standing on            |
 | `/plot permission`                            | `atherystowns.plot.permission.base`    | Base plot command                                        |
 | `/plot permission info`                       | `atherystowns.plot.permission.info`    | Lists all permissions for each group in the current plot |
 | `/plot permission list`                       | `atherystowns.plot.permission.list`    | Lists all world permissions                              |
@@ -30,13 +30,13 @@
 | `/town info <town>`                              | `atherystowns.town.info`         | Displays information about a town                                                          |
 | `/town create <name>`                            | `atherystowns.town.create`       | Creates a town                                                                             |
 | `/town ruin`                                     | `atherystowns.town.ruin`         | Deletes your town                                                                          |
-| `/town claim`                                    | `atherystowns.town.plot.claim`   | Claims a plot in the town                                                                  |
-| `/town unclaim`, `/town abandon`                 | `atherystowns.town.plot.unclaim` | Unclaims a plot from your town                                                             |
+| `/town claim`                                    | `atherystowns.town.claim`        | Claims a plot in the town                                                                  |
+| `/town unclaim`, `/town abandon`                 | `atherystowns.town.unclaim`      | Unclaims a plot from your town                                                             |
 | `/town join <town>`                              | `atherystowns.town.join`         | Joins a town                                                                               |
 | `/town invite <player>`                          | `atherystowns.town.invite`       | Invites a player to your town                                                              |
 | `/town leave`                                    | `atherystowns.town.leave`        | Leaves your current town                                                                   |
-| `/town raid`                                     | `atherystowns.raid.base`         | Base town raiding command                                                                  |
-| `/town raid info`                                | `atherystowns.raid.info`         | Shows current raid point information                                                       |
+| `/town raid`                                     | `atherystowns.town.raid.base`         | Base town raiding command                                                                  |
+| `/town raid info`                                | `atherystowns.town.raid.info`         | Shows current raid point information                                                       |
 | `/town raid create`                              | `atherystowns.town.raid.start`   | Creates a town raid point at the current player location                                   |
 | `/town raid cancel`                              | `atherystowns.town.raid.cancel`  | Cancels your active town raid spawn point                                                  |
 | `/town kick <player>`                            | `atherystowns.town.kick`         | Kicks the given player from your town                                                      |

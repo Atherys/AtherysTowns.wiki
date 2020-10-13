@@ -9,12 +9,12 @@ The basic tax formula is as follows:
 ```
 Each of these parts can be modified by their configured amounts and conditional modifiers, explained below
 
-*`[nation tax modifier]`*
-*`[pvp-tax-modifier]`*
-*`(town base tax)`*
-*`(town area tax)`*
-*`(town resident tax)`*
-*`[town debt]`*
+**`[nation tax modifier]`**
+**`[pvp-tax-modifier]`**
+**`(town base tax)`**
+**`(town area tax)`**
+**`(town resident tax)`**
+**`[town debt]`**
 
 
 ### Tax Amounts

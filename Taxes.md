@@ -1,11 +1,11 @@
 The towns tax system is a method to manage inactive towns. The idea is to discourage town inactivity and clean up towns by removing them if they fail to pay their tax.
 
-When a town is created, it will be taxed at regular intervals. Each town has its own timer for paying taxes. 
+When a town is created, it will be taxed at regular intervals. Each town has its own timer for paying taxes.
 
 ## How Taxes Are Calculated
 The basic tax formula is as follows:
 ```
-(town base tax) + (town area tax) + (town resident tax)
+[nationMultiplier] * [pvp-tax-modifier] * ((town base tax) + (town area tax) + (town resident tax)) + [town debt]
 ```
 Each of these parts can be modified by their configured amounts and conditional modifiers, explained below
 

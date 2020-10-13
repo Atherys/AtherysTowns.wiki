@@ -17,7 +17,7 @@ If a town is oversize ( it has claimed more area than its allowed maximum ), the
 #### **`(town resident tax)`**
 Only active town residents contribute to the town tax ( `taxes.per-resident-tax` ). The definition of a tax resident is any player who is part of the town and was last online within a configured amount of time ( `taxes.inactive-resident-duration` ).
 #### **`[nation tax modifier]`**
-The entire final town tax sum is multiplied by the `nation tax modifier` if the town is part of a nation.
+The entire final town tax sum is multiplied by the `nation tax modifier` if the town is part of a nation. Each nation can configure its own tax modifier.
 #### **`[pvp-tax-modifier]`**
 The entire final town tax sum is multiplied by the `pvp-tax-modifier` if the town has PvP enabled.
 #### **`[town debt]`**

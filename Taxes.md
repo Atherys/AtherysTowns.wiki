@@ -19,7 +19,7 @@ Only active town residents contribute to the town tax ( `taxes.per-resident-tax`
 #### **`[nation tax modifier]`**
 The entire final town tax sum is multiplied by the `nation tax modifier` if the town is part of a nation. Each nation can configure its own tax modifier.
 #### **`[pvp-tax-modifier]`**
-The entire final town tax sum is multiplied by the `pvp-tax-modifier` if the town has PvP enabled.
+The entire final town tax sum is multiplied by the `pvp-tax-modifier` if the town has PvP disabled.
 #### **`[town debt]`**
 When town tax is calculated, it also takes into account any debts the town has. The next tax is added on top of these debts.
 

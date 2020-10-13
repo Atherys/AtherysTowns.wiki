@@ -5,7 +5,7 @@ When a town is created, it will be taxed at regular intervals. Each town has its
 ## How Taxes Are Calculated
 The basic tax formula is as follows:
 ```
-[nationMultiplier] * [pvp-tax-modifier] * ((town base tax) + (town area tax) + (town resident tax)) + [town debt]
+[nation tax modifier] * [pvp-tax-modifier] * ((town base tax) + (town area tax) + (town resident tax)) + [town debt]
 ```
 Each of these parts can be modified by their configured amounts and conditional modifiers, explained below
 

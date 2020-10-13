@@ -7,7 +7,7 @@
   * [Plots](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Plots)
   * [Residents](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Residents)
   * [Town Raids](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Town-Raids)
-  * [Town Raids](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Taxes)
+  * [Taxes](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Taxes)
 * Nations
   * [Creating a Nation](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Creating-a-Nation)
   * [Managing a Nation](https://github.com/Atherys-Horizons/AtherysTowns/wiki/Managing-a-Nation)

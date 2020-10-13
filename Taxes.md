@@ -9,9 +9,11 @@ Each of these parts can be modified by their configured amounts and conditional 
 
 ### Tax Amounts
 * Base Tax
-  * Town base tax is taken directly from the configuration ( `taxes.base-tax` ) and is conditionally multiplied by the `pvp-tax-modifier` if the town has PvP enabled.
+  * Town base tax is taken directly from the configuration ( `taxes.base-tax` )
+  * It is conditionally multiplied by the `pvp-tax-modifier` if the town has PvP enabled.
 * Per Block Area Tax
-  * 
+  * Town area tax is calculated by multiplying the `taxes.per-block-area-tax` amount by the total area of the town.
+  * If a town is oversize ( it has claimed more area than its allowed maximum ), the additional area which is over the maximum size will be taxed as normal, and then multiplied by the `oversize-area-tax-modifier`.
 * Per Resident Tax
 ### Tax Modifiers
 #### Oversize Area Tax Modifier

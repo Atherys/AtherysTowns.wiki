@@ -12,8 +12,7 @@ AtherysTowns is a Sponge plugin inspired for Towny, intended to bring features o
 
 ## Guide
 
-1. Install a PostgreSQL Database
-2. Setup AtherysCore ( See https://github.com/Atherys-Horizons/AtherysCore/wiki )
-3. Setup AtherysParties ( After having setup AtherysCore, AtherysParties is a simple drag-n-drop into your mods folder )
-4. Setup a permission management plugin ( Recommended: https://ore.spongepowered.org/Luck/LuckPerms )
-5. Drop and drop the AtherysTowns jar into your mods folder, and you're all set!
+1. Setup AtherysCore ( See https://github.com/Atherys-Horizons/AtherysCore/wiki )
+2. Setup AtherysParties ( After having setup AtherysCore, AtherysParties is a simple drag-n-drop into your mods folder )
+3. Setup a permission management plugin ( Recommended: https://ore.spongepowered.org/Luck/LuckPerms )
+4. Drop and drop the AtherysTowns jar into your mods folder, and you're all set!

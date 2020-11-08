@@ -131,6 +131,16 @@ town {
     town-leader-role=mayor
     town-spawn-cooldown-minutes=0
     town-spawn-warmup-seconds=0
+    default-plot-permissions [
+        { 
+          context = "atherys:town" 
+          world-permission = "atherystowns.world.interact.redstone" 
+        },
+        { 
+          context = "atherys:ally" 
+          world-permission = "atherystowns.world.interact.tile" 
+        }
+    ]
 }
 town-chat-prefix="&f[&bT&f]&r"
 ```

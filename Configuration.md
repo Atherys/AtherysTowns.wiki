@@ -1,7 +1,7 @@
 ## Example Configuration
 Here is an example configuration for the AtherysTowns plugin
 
-```conf
+```python
 economy-enabled=false
 max-residents-to-display=25
 min-residents-to-create-town=3
